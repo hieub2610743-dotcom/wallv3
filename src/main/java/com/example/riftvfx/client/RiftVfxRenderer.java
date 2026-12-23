@@ -240,7 +240,14 @@ public class RiftVfxRenderer extends GeoEntityRenderer<RiftVfxEntity> {
                     RenderUtils.translateToPivotPoint(poseStack, bone);
                     RenderUtils.rotateMatrixAroundBone(poseStack, bone);
                     RenderUtils.scaleMatrixForBone(poseStack, bone);
-                    this.tmpVec.set(0.0f, -1.5f / 16.0f, 0.0f, 1.0f);
+                    RenderUtils.translateAwayFromPivotPoint(poseStack, bone);
+                    // Dao dau X de khop chinh xac pixel khe nut tren UV north/south trong GeckoLib 4
+                    this.tmpVec.set(
+                            -bone.getPivotX() / 16.0f,
+                            (bone.getPivotY() - 1.5f) / 16.0f,
+                            bone.getPivotZ() / 16.0f,
+                            1.0f
+                    );
                     poseStack.peek().getPositionMatrix().transform(this.tmpVec);
                     this.currentBaseInverse.transform(this.tmpVec);
                     this.currentWallState.segX[segIdx] = this.tmpVec.x();
