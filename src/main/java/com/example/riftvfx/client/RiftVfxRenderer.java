@@ -36,18 +36,18 @@ public class RiftVfxRenderer extends GeoEntityRenderer<RiftVfxEntity> {
     // Thong so vet nut (don vi: block)
     private static final float BASE_RIFT_Y = 3.0f;
     private static final float BASE_RIFT_LENGTH = 3.0f;
-    private static final float TARGET_RIFT_Y = 25.0f;
-    private static final float TARGET_LENGTH = 20.0f;
+    private static final float TARGET_RIFT_Y = 10.0f;
+    private static final float TARGET_LENGTH = 5.0f;
     private static final float SCALE_LENGTH = TARGET_LENGTH / BASE_RIFT_LENGTH;
     private static final float SCALE_WIDTH = SCALE_LENGTH;
 
     // Cau hinh buc tuong xu (giu nguyen tu v2.2.0)
     private static final float WALL_SPAWN_RATE = 1800.0f;
-    private static final int MAX_FALLING_COINS = 3800;
-    private static final int MAX_GROUND_COINS = 700;
-    private static final float COIN_SIZE_MIN = 0.50f;
-    private static final float COIN_SIZE_MAX = 0.72f;
-    private static final float WALL_THICKNESS = 0.55f;
+    private static final int MAX_FALLING_COINS = 1000;
+    private static final int MAX_GROUND_COINS = 300;
+    private static final float COIN_SIZE_MIN = 0.10f;
+    private static final float COIN_SIZE_MAX = 0.22f;
+    private static final float WALL_THICKNESS = 0.02f;
     private static final float TERM_VEL_MIN = 10.0f;
     private static final float TERM_VEL_MAX = 14.0f;
     private static final float VEL_DRAG = 2.8f;
